@@ -21,7 +21,11 @@ The main objectives are:
 
 ## Dataset
 
-The project uses the UCI Online Shoppers Purchasing Intention Dataset.
+This project uses the Online Shoppers Purchasing Intention Dataset obtained from the UCI Machine Learning Repository.
+
+Dataset source: UCI Machine Learning Repository – Online Shoppers Purchasing Intention Dataset
+
+The dataset contains 12,330 online shopping sessions and 18 attributes, including the target variable Revenue.
 
 Dataset characteristics:
 
@@ -34,6 +38,10 @@ Dataset characteristics:
 The target variable indicates whether a shopping session resulted in a purchase.
 
 Dataset source: UCI Machine Learning Repository.
+
+Sakar, C. & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F88Q.
+
+The dataset is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Methodology
 
